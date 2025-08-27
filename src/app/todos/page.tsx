@@ -1,5 +1,5 @@
 import React from "react";
-import supabase from "../../config/supabase";
+import { supabase } from "../../config/supabase";
 import { type Todo } from "@/types/share-types";
 
 const TodoPage = async () => {

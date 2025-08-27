@@ -1,7 +1,7 @@
 /* eslint-disable react-hooks/exhaustive-deps */
 "use client";
 
-import supabase from "@/config/supabase";
+import { supabase } from "@/config/supabase";
 import { TodoContext } from "@/contexts/TodoProvider";
 import { Todo } from "@/types/share-types";
 import React, { useContext, useEffect, useState } from "react";
